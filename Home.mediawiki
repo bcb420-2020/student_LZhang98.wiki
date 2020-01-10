@@ -11,6 +11,6 @@ __TOC__
 
 ==Journal==
 
-[https://github.com/bcb420-2020/student_LZhang98/wiki/journal1 1 - Initial set-up ]
+[https://github.com/bcb420-2020/student_LZhang98/wiki/J1 Entry 1: Initial set-up ]
 
 ==Insights==
