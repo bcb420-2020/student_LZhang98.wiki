@@ -20,7 +20,9 @@ Complete the initial setup assignment of the course.
 
 ===Docker===
 
-
+* Signed up for Docker account: username lzhang98
+* Installed Docker for Windows at https://www.docker.com/products/docker-desktop
+* 
 
 ==Conclusion==
 
