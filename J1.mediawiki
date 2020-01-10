@@ -1,3 +1,33 @@
 =1: Initial Set-up=
 
+Time estimated: 1 h; Time taken: ; Date started: 2020-01-10; Date completed: 2020-01-10
+
 __TOC__
+
+==Objective==
+
+Complete the initial setup assignment of the course.
+
+Time estimated: 1 h; time taken: 1 h
+
+Date started: 2020-01-10; Date finished: 2020-01-10
+
+__TOC__
+
+==Notes==
+
+===Setting up my wiki page===
+
+* Submitted issue titled "Initial set-up. github name: LZhang98". Added to bcb420 organization.
+* Referenced template given at https://github.com/bcb420-2020/ExampleStudent/wiki to start my Student Info Page (home page of my wiki).
+* In the '''Journal''' section, began a new entry (this one) to document my progress on the initial assignment.
+
+===Docker===
+
+
+
+==Conclusion==
+
+
+
+==References==
