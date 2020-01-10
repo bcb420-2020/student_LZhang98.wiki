@@ -1,6 +1,6 @@
 =1: Initial Set-up=
 
-Time estimated: 1 h; time taken: 1 h
+Time estimated: 1 h; time taken:
 
 Date started: 2020-01-10; Date finished: 2020-01-10
 
