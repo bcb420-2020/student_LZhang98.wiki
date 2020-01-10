@@ -20,9 +20,19 @@ Complete the initial setup assignment of the course.
 
 ===Docker===
 
-* Signed up for Docker account: username lzhang98
-* Installed Docker for Windows at https://www.docker.com/products/docker-desktop
-* 
+* Signed up for Docker account: username lzhang98 (in case I need it)
+* Installed Docker in my Ubuntu WSL:
+** <code>sudo apt-get install docker.io</code>
+* Cloned the bcb420 github repository in my BCB420 course folder:
+** <code>git clone https://github.com/bcb420-2020/General_Course_Info</code>
+* In <code>General_Course_Info</code> directory, run <code>docker build .</code>
+** ERROR: <code>Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?</code>
+** Solution not found
+
+* Let's try again. Installed Docker Desktop for Windows 10 from https://www.docker.com/products/docker-desktop
+* Navigated to <code>General_Course_Info</code> directory, then run <code>docker build .</code>
+** ERROR: same thing as before
+** 
 
 ==Conclusion==
 
