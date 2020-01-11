@@ -32,10 +32,23 @@ Complete the initial setup assignment of the course.
 * Let's try again. Installed Docker Desktop for Windows 10 from https://www.docker.com/products/docker-desktop
 * Navigated to <code>General_Course_Info</code> directory, then run <code>docker build .</code>
 ** ERROR: same thing as before
-** 
+** Solution not found
+
+* Installed Docker Toolbox. Ran Quickstart terminal as admin
+* ERROR: 
+
+<code>
+Starting "default"...
+(default) Check network to re-create if needed...
+(default) Windows might ask for the permission to configure a dhcp server. Sometimes, such confirmation window is minimized in the taskbar.
+Error setting up host only network on machine start: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe modifyvm default --nic2 hostonly --nictype2 82540EM --nicpromisc2 deny --hostonlyadapter2 VirtualBox Host-Only Ethernet Adapter #2 --cableconnected2 on failed:
+VBoxManage.exe: error: Code E_FAIL (0x80004005) - Unspecified error (extended info not available)
+VBoxManage.exe: error: Context: "LockMachine(a->session, LockType_Write)" at line 529 of file VBoxManageModifyVM.cpp
+Looks like something went wrong in step ´Checking status on default´... Press any key to continue...
+</code>
 
 ==Conclusion==
 
-
+I suck at this
 
 ==References==
