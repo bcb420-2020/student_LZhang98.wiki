@@ -1,6 +1,6 @@
 =1: Initial Set-up=
 
-Time estimated: 1 h; time taken:
+Time estimated: 1 h; time taken: 5 h
 
 Date started: 2020-01-10; Date finished: 2020-01-10
 
@@ -27,28 +27,21 @@ Complete the initial setup assignment of the course.
 ** <code>git clone https://github.com/bcb420-2020/General_Course_Info</code>
 * In <code>General_Course_Info</code> directory, run <code>docker build .</code>
 ** ERROR: <code>Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?</code>
-** Solution not found
+** Solution not found. (Reason: WSL doesn't correctly implement cgroups/kernel namespaces <ref>https://www.reddit.com/r/bashonubuntuonwindows/comments/8cvr27/docker_is_running_natively_on_wsl/</ref> to run docker without Docker Desktop)
 
 * Let's try again. Installed Docker Desktop for Windows 10 from https://www.docker.com/products/docker-desktop
 * Navigated to <code>General_Course_Info</code> directory, then run <code>docker build .</code>
 ** ERROR: same thing as before
-** Solution not found
-
-* Installed Docker Toolbox. Ran Quickstart terminal as admin
-* ERROR: 
-
-<code>
-Starting "default"...
-(default) Check network to re-create if needed...
-(default) Windows might ask for the permission to configure a dhcp server. Sometimes, such confirmation window is minimized in the taskbar.
-Error setting up host only network on machine start: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe modifyvm default --nic2 hostonly --nictype2 82540EM --nicpromisc2 deny --hostonlyadapter2 VirtualBox Host-Only Ethernet Adapter #2 --cableconnected2 on failed:
-VBoxManage.exe: error: Code E_FAIL (0x80004005) - Unspecified error (extended info not available)
-VBoxManage.exe: error: Context: "LockMachine(a->session, LockType_Write)" at line 529 of file VBoxManageModifyVM.cpp
-Looks like something went wrong in step ´Checking status on default´... Press any key to continue...
-</code>
+** Solution: Enable Visualization in System BIOS.
+* Ran <code>docker build .</code> in <code>General_Course_Info</code> directory.
 
 ==Conclusion==
 
-I suck at this
+* Installing software is very difficult.
+* My computer should now be ready for the course.
+* Docker allows for one-line image/container building.
+* Next: work through review units in preparation for the quiz.
 
 ==References==
+
+<references/>
