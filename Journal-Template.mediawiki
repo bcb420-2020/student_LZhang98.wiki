@@ -22,5 +22,39 @@ __TOC__
 
 * Remarks
 * Next:
+
 ==References==
-^ https://www.reddit.com/r/bashonubuntuonwindows/comments/8cvr27/docker_is_running_natively_on_wsl/
+
+
+= Raw Text =
+
+<pre>
+= X: Title =
+
+Time estimated: X h; time taken: X h
+
+Date started: 2020-XX-XX; Date finished: 2020-XX-XX
+
+__TOC__
+
+==Objective==
+
+==Notes==
+
+=== Task 1 ===
+
+*
+
+=== Task 2 ===
+
+*
+
+==Conclusion==
+
+* Remarks
+* Next:
+
+==References==
+
+
+</pre>
