@@ -1,8 +1,8 @@
 = 2: Plagiarism =
 
-Time estimated: 30 min; time taken: 30 min
+Time estimated: 30 min; time taken: 15 min
 
-Date started: 2020-01-13; Date finished: 2020-XX-XX
+Date started: 2020-01-13; Date finished: 2020-01-13
 
 __TOC__
 
