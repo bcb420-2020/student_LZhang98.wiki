@@ -1,2 +1,46 @@
-=2 - Plagiarism=
+= 2: Plagiarism =
 
+Time estimated: 30 min; time taken: 30 min
+
+Date started: 2020-01-13; Date finished: 2020-XX-XX
+
+__TOC__
+
+==Objective==
+
+Complete the mandatory Plagiarism unit to exhibit proper citation habits.
+
+==Notes==
+
+NB: I have completed this unit before. Much of this content is repeated from my journal entry for BCH441 <ref> Retrieved from http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luke_Zhang/BCH441_Journal#1_-_Plagiarism</ref>.
+
+=== Bioinformatics Prep Chapter 5 ===
+
+* Full Disclosure Policy: everything that is not my own idea must has a source and must therefore be attributed
+* Informal citation procedures include phrases such as "inspired by" or "according to."
+* All code I borrow or adapt must be referenced. This includes open-source code, code in other languages, code from a different course, from other students, or in the public domain.
+* Do not adjust results after obtaining them: this is called "concoction."
+
+=== Reference models ===
+
+* Citing the methods section of a journal article:
+** Trapnell, C. et al. (2012). Differential gene and transcript expression analysis of RNA-seq experiments with TopHat and Cufflinks. Nature Protocols, 7, 562–578. Retrieved from https://www.nature.com/articles/nprot.2012.016
+* Citing code from StackOverflow:
+<pre>
+ # The following code is based on the solution provided by users 
+ # phoxis and bnaul on StackOverflow: https://stackoverflow.com/questions/2564258/
+plot(x,y1,type="l",col="red")
+lines(x,y2,col="green")
+</pre>
+* Citing a classmate's journal.
+** Retrieved from Luke Zhang's journal: http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luke_Zhang/BCH441_Journal
+
+==Conclusion==
+
+* Full Disclosure is a vital practice in academia for ethical and practical reasons.
+* As a student, I must understand the line between healthy collaboration with peers and unhealthy plagiarism practices.
+* Next: Work through the rest of the preparatory material and brush up on BCH441 material.
+
+==References==
+
+<references />
