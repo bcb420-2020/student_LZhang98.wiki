@@ -61,7 +61,7 @@ plasmidDB[["pACYC184"]] # retrieve entire pACYC184
 === 2.10: Subsetting and Filtering R Objects ===
 
 * [ ] extracts one or more elements
-* [[ ]] extracts a single element
+* [ [ ] ] extracts a single element
 * $ extracts a single named element
 
 * [ ] can contain vectors as ranges
