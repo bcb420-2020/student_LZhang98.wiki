@@ -1,1 +1,88 @@
-=3: Preparatory Material=
+= 3: Preparatory Material =
+
+Time estimated: 4 h; time taken: 5 h
+
+Date started: 2020-01-20; Date finished: 2020-01-21
+
+__TOC__
+
+==Objective==
+
+Go over the preparatory material wiki to review for the quiz on the 21st.
+
+==Notes==
+
+=== 2.6: Basic R Syntax ===
+
+* ^: exponentiation
+* %%: modulo operator
+* %/%: integer division
+* !: not
+* &: AND
+* |: OR
+* ==: equality
+
+===  2.8: Data Frames ===
+
+* Data frames can only store atomic elements in their cells
+<source lang="R">
+rownames(DF)  # set the names of the rows of a dataframe to something
+nrow(DF)  # number of rows in a dataframe
+ncol(DF)   # number of columns in a dataframe
+</source>
+* We can access a row or column by its name or its index
+<source lang="R">
+DF["rowname", ]  # get row named 'rowname'
+DF[1, ] # get the first row
+DF[, "colname"] # get column named 'colname'
+DF[, 2] # get second column
+
+DF <- DF[, -2] # remove second row
+</source>
+
+* rbind/cbind adds a row/col respectively to a dataframe
+
+=== 2.9: Lists ===
+
+* Lists are ordered collections of elements (of any kind)
+* Tasks:
+<source lang="R">
+pACYC184 <- list(size=4245, marker=c("Tet", "Cam"), ori="p15A)
+
+plasmidDB <- list()
+plasmidDB[["pUC19"]] <- pUC19
+
+plasmidDB[["pACYC184"]] <- pACYC184  # add pACYC184 to database
+
+plasmidDB[["pBR322"]] <- list(size=4361, marker=c("Amp","Tet"), ori="ColE1")
+plasmidDB[["pACYC184"]] # retrieve entire pACYC184
+</source>
+
+=== 2.10: Subsetting and Filtering R Objects ===
+
+* [ ] extracts one or more elements
+* [[ ]] extracts a single element
+* $ extracts a single named element
+
+* [ ] can contain vectors as ranges
+* ranges can be names, integers/indices, or booleans
+* order(col) function returns a vector of indices, sorted by the input col
+* grep(pattern, x) function returns a vector of booleans for all elements of x that match to pattern
+
+=== 3.3: Storing Data ===
+
+* Databases need to be scalable
+* ACID compliance for good database design
+** Atomicity: all transactions either succeed entirely or don't occur at all. Cannot partially fail.
+** Consistency: any transaction goes from valid state to valid state
+** Isolation: concurrent transactions occur as if they occurred one after the other
+** Durability: transactions remain permanently committed after occurring, even if errors occur after it completes.
+* Entry-relationship diagrams display relationships between entities and their attributes. Edges in an ERD have cardinality (generally 1 - to - 0...N)
+
+==Conclusion==
+
+* Went over specific details from BCH441 in preparation for the course.
+* Next: Complete the quiz and begin looking at the assignment.
+
+==References==
+
