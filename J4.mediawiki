@@ -1,0 +1,30 @@
+= 4: Assignment 1 =
+
+Time estimated: 10 h; time taken: X h
+
+Date started: 2020-01-28; Date finished: 2020-XX-XX
+
+__TOC__
+
+==Objective==
+
+First set up the bcb420 docker image/container, then complete the first assignment.
+
+==Notes==
+
+=== Docker again ===
+
+* git pulled the updated bcb420 general course info repo
+* ran docker build . to build the docker image, and tagged the image as <code>bcb420-base</code>
+* next: clarify how to build the container
+
+=== Browsing GEO for a dataset ===
+
+*
+
+==Conclusion==
+
+* Remarks
+* Next:
+
+==References==
