@@ -20,7 +20,17 @@ First set up the bcb420 docker image/container, then complete the first assignme
 
 === Browsing GEO for a dataset ===
 
-*
+* Used the [https://www.ncbi.nlm.nih.gov/sites/GDSbrowser GEO dataset browser]
+* Searched <code>homo sapiens count illumina viral</code> for human RNAseq samples treated with viral pathogens.
+** Thought looking at response to a virus would be interesting (and topical).
+* Found 2 results:
+** [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68849 GSE68849], 2016, 10 samples
+** [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40593 GSE40593], 2012, 11 samples
+* Claim GSE68849 as it is the more recent choice with sufficient samples. Also seems to have a simpler experiment.
+** Possible problem: supplementary files list <code>GSE68849_non-normalized.txt.gz</code>. Is this what we're looking for?
+
+=== Analyzing the Data ===
+
 
 ==Conclusion==
 
