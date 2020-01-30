@@ -31,7 +31,7 @@ First set up the bcb420 docker image/container, then complete the first assignme
 
 * Feedback points out that this data set is not RNAseq. Checked and it was by array.
 * Update search parameters to (on advanced search):
-** <code>("gse"[Filter] AND "Homo sapiens"[Organism] AND "Expression profiling by high throughput sequencing"[Filter] AND ("2011/01/01"[PDAT] : "2020/12/31"[PDAT]) AND ("5"[n_samples] : "60"[n_samples]) AND "TXT"[Supplementary Files]) lung 
+** <code>("gse"[Filter] AND "Homo sapiens"[Organism] AND "Expression profiling by high throughput sequencing"[Filter] AND ("2011/01/01"[PDAT] : "2020/12/31"[PDAT]) AND ("5"[n_samples] : "60"[n_samples]) AND "TXT"[Supplementary Files]) lung </code>
 ** This also switches my focus to lung tissues, another point of interest for me
 * Chose [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83213 GSE83213]
 * Updated Student Wiki page
