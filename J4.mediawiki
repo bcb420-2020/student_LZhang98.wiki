@@ -52,7 +52,13 @@ First set up the bcb420 docker image/container, then complete the first assignme
  Max.   :14833.318   Max.   :9754.586  
 </pre>
 
-==Cleaning the data==
+===New Dataset===
+
+* Since I didn't want to work with FPKMs anymore in order to use edgeR methods, I decided to look for a new dataset.
+* https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110021
+
+===Cleaning the data===
+
 
 
 
