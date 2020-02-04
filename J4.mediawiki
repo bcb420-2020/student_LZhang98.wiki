@@ -41,16 +41,6 @@ First set up the bcb420 docker image/container, then complete the first assignme
 * The experiment has two groups:
 ** Control: normal lung tissue cells, 91 samples
 ** Test/diseased: lung tissue cells afflicted with COPD, 98 samples
-* Aggregated all normal samples (with column name <code>"...-NOR"</code>) and all test samples (with column name <code>...-COPD</code>) to get a mean level of expression per gene per group. Resultant data summary:
-<pre>
-     Normal               COPD         
- Min.   :    0.006   Min.   :   0.001  
- 1st Qu.:    1.590   1st Qu.:   1.644  
- Median :    6.203   Median :   6.361  
- Mean   :   25.315   Mean   :  23.104  
- 3rd Qu.:   15.183   3rd Qu.:  15.271  
- Max.   :14833.318   Max.   :9754.586  
-</pre>
 
 ===New Dataset===
 
