@@ -1,8 +1,8 @@
 = 4: Assignment 1 =
 
-Time estimated: 10 h; time taken: X h
+Time estimated: 10 h; time taken: 12 h
 
-Date started: 2020-01-28; Date finished: 2020-XX-XX
+Date started: 2020-01-28; Date finished: 2020-02-04
 
 __TOC__
 
