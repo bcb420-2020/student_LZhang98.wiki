@@ -47,7 +47,7 @@ First set up the bcb420 docker image/container, then complete the first assignme
 * Since I didn't want to work with FPKMs anymore in order to use edgeR methods, I decided to look for a new dataset.
 * https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110021
 * 12 samples with 4 lanes per sample = 48 columns in dataframe. Verified that the data is consistent of raw counts (integer values)
-* The experiment has 2 groups: control (no TGFb treatment) and experimental (with TGFb treatment)
+* The experiment has 2 groups: control (no TGFb treatment) and experimental (with TGFb treatment) <ref>https://www.ncbi.nlm.nih.gov/pubmed/31889146</ref>
 ** Each group has expression profiling done at 2 time points: 1 day after treatment and 20 days after treatment.
 ** 4 experimental groups and 3 replicates each totals to 12 samples.
 * <code>dim(data)</code> shows that there are 25702 genes (before cleaning)
@@ -69,7 +69,7 @@ First set up the bcb420 docker image/container, then complete the first assignme
 ===Mapping to HUGO symbols===
 
 * What is the standard of the current rownames in my data frame?
-* Supplementary file for annotations lists the rownames as Entrez Gene IDs
+* Supplementary file for annotations lists the rownames as Entrez Gene IDs <ref>https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110021</ref>
 ** How to map from Entrez to HGNC?
 ** Use the <code>org.Hs.eg.db</code> and <code>annotate</code> packages.<ref>Adapted from https://www.gungorbudak.com/blog/2018/08/07/convert-gene-symbols-to-entrez-ids-in-r/</ref>
 * Mapping results in 345 NA values. Delete these rows.
