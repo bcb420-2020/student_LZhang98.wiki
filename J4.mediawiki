@@ -69,12 +69,20 @@ First set up the bcb420 docker image/container, then complete the first assignme
 ===Mapping to HUGO symbols===
 
 * What is the standard of the current rownames in my data frame?
-* Data analysis section of paper (https://www.ncbi.nlm.nih.gov/pubmed/31889146) says that they were mapped to hg19 by Subread
-** What is Subread, and what are its inputs?
+* Supplementary file for annotations lists the rownames as Entrez Gene IDs
+** How to map from Entrez to HGNC?
+** Use the <code>org.Hs.eg.db</code> and <code>annotate</code> packages.<ref>Adapted from https://www.gungorbudak.com/blog/2018/08/07/convert-gene-symbols-to-entrez-ids-in-r/</ref>
+* Mapping results in 345 NA values. Delete these rows.
+* Uniqueness test for HUGO symbols passed completely. No need to check for duplicate rownames.
+* Workflow complete: <code>mapped_data</code> is my final dataframe, as per assignment specifications.
 
 ==Conclusion==
 
-* Remarks
-* Next:
+* Through data cleaning methods, I was able to filter out around half of my dataset (from 25702 to 12914 features).
+* It may be luck but I didn't have to worry too much about complications during the mapping procedure. Something to look into at a later time.
+* If time allows, a density plot will make the effect of my normalization easier to see.
+* Next: Keep an eye out for any new insights on assignment requirements so I can fix them before the deadline actually passes.
 
 ==References==
+
+<references />
