@@ -56,11 +56,17 @@ First set up the bcb420 docker image/container, then complete the first assignme
 
 * Since I didn't want to work with FPKMs anymore in order to use edgeR methods, I decided to look for a new dataset.
 * https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110021
+* 12 samples with 4 lanes per sample = 48 columns in dataframe. Verified that the data is consistent of raw counts (integer values)
+* The experiment has 2 groups: control (no TGFb treatment) and experimental (with TGFb treatment)
+** Each group has expression profiling done at 2 time points: 1 day after treatment and 20 days after treatment.
+** 4 experimental groups and 3 replicates each totals to 12 samples.
+* <code>dim(data)</code> shows that there are 25702 genes (before cleaning)
+* Added up counts from all 4 lanes into one sample and renamed the columns. End result is 12 columns, one per sample.
+* Boxplot of all replicates for the control group (no TGFb treatment) at day-1 and day-20 time points demonstrates clear change in expression distribution across conditions.
 
 ===Cleaning the data===
 
-
-
+* 
 
 ==Conclusion==
 
