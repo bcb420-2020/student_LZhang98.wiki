@@ -16,19 +16,37 @@ Complete the short homework assignment detailed over reading week.
 
 * Copy-pasted the given txt of gene names (https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) and entered them into the query box (https://biit.cs.ut.ee/gprofiler/gost)
 * Cleared all data sources, then reselected GO biological processes, WikiPathway and Reactome
+* Clicked "Run Query."
 * Question: how to set multiple hypothesis testing model?
 
 === Questions ===
 
 * What is the top term returned in each data source?
+** From GO:BP: Top term is immune response with ID GO:0006955
+** From REAC: Top term is Immune System with ID REAC:R-HSA-168256
+** From WP: Top term is TYROBP Causal Network with ID WP:WP3945
 * How many genes are in each of the above genesets returned?
+** 006955: T = 2286
+** R-HSA-168256: T = 2146
+** WP3945: T = 61
 * How many genes from our query are found in the above genesets?
+** 006955: T intersect Q = 280
+** R-HSA-168256: T intersect Q = 217
+** WP3945: T intersect Q = 27
 * Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+** The results have been significantly changed.
+** Top result from GO:BP:
+*** Term name: response to interferon gamma, ID GO:0034341
+*** T = 196
+*** T intersect Q = 48
+** Top result from REAC:
+*** Term name: immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell, ID REAC:R-HSA-198933
+*** T = 181
+*** T intersect Q = 47
+** Top result from WP is entirely unchanged.
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+** I am ... not quite sure what this means.
 
 ==Conclusion==
 
-* Remarks
-* Next:
-
-==References==
+* Next: Get started on the second assignment due next week.
