@@ -1,6 +1,6 @@
 = 6: Enrichment Analysis Homework =
 
-Time estimated: 1 h; time taken: X h
+Time estimated: 1 h; time taken: 1 h
 
 Date started: 2020-02-24; Date finished: 2020-02-24
 
