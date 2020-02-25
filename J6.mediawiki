@@ -1,0 +1,34 @@
+= 6: Enrichment Analysis Homework =
+
+Time estimated: 1 h; time taken: X h
+
+Date started: 2020-02-24; Date finished: 2020-02-24
+
+__TOC__
+
+==Objective==
+
+Complete the short homework assignment detailed over reading week.
+
+==Notes==
+
+=== g:Profiler Query ===
+
+* Copy-pasted the given txt of gene names (https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) and entered them into the query box (https://biit.cs.ut.ee/gprofiler/gost)
+* Cleared all data sources, then reselected GO biological processes, WikiPathway and Reactome
+* Question: how to set multiple hypothesis testing model?
+
+=== Questions ===
+
+* What is the top term returned in each data source?
+* How many genes are in each of the above genesets returned?
+* How many genes from our query are found in the above genesets?
+* Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+* Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+==Conclusion==
+
+* Remarks
+* Next:
+
+==References==
