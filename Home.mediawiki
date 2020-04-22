@@ -30,3 +30,20 @@ __TOC__
 [https://github.com/bcb420-2020/student_LZhang98/wiki/J8 Entry 9: Assignment 3] 
 
 ==Insights==
+
+===1. Data needs to be clean to be useful===
+
+In A1, we worked with uncurated data and used established data cleaning methods to process and normalize our dataset. These simple steps had surprisingly large effects on the dataset as a whole, as we were able to remove large amounts of uninformative entries. These steps were vital to getting good results in later steps of the workflow.
+
+===2. Understand the bioinformatics toolkit===
+
+Much of bioinformatics analysis is the use of statistical tools. These tools often have alternatives for each other and work on arbitrarily set thresholds and cutoffs. Understanding how to turn the right knobs to adjust our methods to our goals with our data is key to getting presentable results.
+
+===3. R programming requires practice===
+
+Several times throughout the semester, I found myself looking at past assignments, homework, and journal entries to recall how to do basic tasks in R. Things such as indexing, function parameters, and other syntax issues frequently come up as I don't often use this language. It is important to frequently practice with this language so my skills don't rust.
+
+===4. Try practicing these methods on other datasets!===
+
+The workflow covered in this course, going from raw dataset to cleaned, to thresholded ORA, and finally GSEA, is a fundamental bioinformatics process. To really makes sure I learned enough from this course, I should find extra time to practice what I learned on other data and see if I could get good results.
+
